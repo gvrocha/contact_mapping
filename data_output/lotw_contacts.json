@@ -832,6 +832,22 @@
     "itu_zone": ""
   },
   {
+    "call": "NL8F",
+    "datetime": "2026-11-15T22:15:00",
+    "lotw_upload_datetime": "2026-11-15T22:42:04",
+    "qsl_date": "2026-12-02T00:46:05",
+    "band": "15m",
+    "mode": "FT8",
+    "dxcc": "6",
+    "country": "ALASKA",
+    "continent": "NA",
+    "confirmed": true,
+    "gridsquare": "AO63",
+    "state": "AK",
+    "cq_zone": "01",
+    "itu_zone": "01"
+  },
+  {
     "call": "KF9UG",
     "datetime": "2026-11-15T22:13:00",
     "lotw_upload_datetime": "2026-11-15T22:42:04",
@@ -846,22 +862,6 @@
     "state": "IN",
     "cq_zone": "04",
     "itu_zone": "08"
-  },
-  {
-    "call": "NL8F",
-    "datetime": "2026-11-15T22:15:00",
-    "lotw_upload_datetime": "2026-11-15T22:42:04",
-    "qsl_date": null,
-    "band": "15m",
-    "mode": "FT8",
-    "dxcc": "",
-    "country": "",
-    "continent": "NA",
-    "confirmed": false,
-    "gridsquare": "",
-    "state": "",
-    "cq_zone": "",
-    "itu_zone": ""
   },
   {
     "call": "JR8AMF",
@@ -18944,6 +18944,22 @@
     "itu_zone": "27"
   },
   {
+    "call": "WB3FAA",
+    "datetime": "2026-08-29T03:15:00",
+    "lotw_upload_datetime": "2026-08-29T03:37:02",
+    "qsl_date": "2026-12-01T20:04:18",
+    "band": "40m",
+    "mode": "FT8",
+    "dxcc": "291",
+    "country": "UNITED STATES OF AMERICA",
+    "continent": "NA",
+    "confirmed": true,
+    "gridsquare": "FN21AE",
+    "state": "PA",
+    "cq_zone": "05",
+    "itu_zone": "08"
+  },
+  {
     "call": "ES5RY",
     "datetime": "2026-08-29T03:12:00",
     "lotw_upload_datetime": "2026-08-29T03:37:02",
@@ -18953,22 +18969,6 @@
     "dxcc": "",
     "country": "",
     "continent": "EU",
-    "confirmed": false,
-    "gridsquare": "",
-    "state": "",
-    "cq_zone": "",
-    "itu_zone": ""
-  },
-  {
-    "call": "WB3FAA",
-    "datetime": "2026-08-29T03:15:00",
-    "lotw_upload_datetime": "2026-08-29T03:37:02",
-    "qsl_date": null,
-    "band": "40m",
-    "mode": "FT8",
-    "dxcc": "",
-    "country": "",
-    "continent": "NA",
     "confirmed": false,
     "gridsquare": "",
     "state": "",
