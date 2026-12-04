@@ -3219,17 +3219,17 @@
     "call": "NV1U/HR9",
     "datetime": "2026-10-19T02:09:00",
     "lotw_upload_datetime": "2026-10-19T02:14:02",
-    "qsl_date": null,
+    "qsl_date": "2026-12-03T21:09:02",
     "band": "40m",
     "mode": "FT8",
-    "dxcc": "",
-    "country": "",
+    "dxcc": "80",
+    "country": "HONDURAS",
     "continent": "NA",
-    "confirmed": false,
-    "gridsquare": "",
+    "confirmed": true,
+    "gridsquare": "EK66RH",
     "state": "",
-    "cq_zone": "",
-    "itu_zone": ""
+    "cq_zone": "07",
+    "itu_zone": "11"
   },
   {
     "call": "N7OMI",
@@ -6656,6 +6656,22 @@
     "itu_zone": "07"
   },
   {
+    "call": "WA2NBG",
+    "datetime": "2026-10-04T11:12:00",
+    "lotw_upload_datetime": "2026-10-04T14:24:34",
+    "qsl_date": "2026-12-04T14:18:12",
+    "band": "40m",
+    "mode": "FT8",
+    "dxcc": "291",
+    "country": "UNITED STATES OF AMERICA",
+    "continent": "NA",
+    "confirmed": true,
+    "gridsquare": "FM02CU",
+    "state": "SC",
+    "cq_zone": "05",
+    "itu_zone": "08"
+  },
+  {
     "call": "K3JSJ",
     "datetime": "2026-10-04T13:34:00",
     "lotw_upload_datetime": "2026-10-04T14:24:34",
@@ -6738,22 +6754,6 @@
   {
     "call": "W4ZRQ",
     "datetime": "2026-10-04T11:05:00",
-    "lotw_upload_datetime": "2026-10-04T14:24:34",
-    "qsl_date": null,
-    "band": "40m",
-    "mode": "FT8",
-    "dxcc": "",
-    "country": "",
-    "continent": "NA",
-    "confirmed": false,
-    "gridsquare": "",
-    "state": "",
-    "cq_zone": "",
-    "itu_zone": ""
-  },
-  {
-    "call": "WA2NBG",
-    "datetime": "2026-10-04T11:12:00",
     "lotw_upload_datetime": "2026-10-04T14:24:34",
     "qsl_date": null,
     "band": "40m",
@@ -31632,6 +31632,22 @@
     "itu_zone": "11"
   },
   {
+    "call": "N4NJJ",
+    "datetime": "2026-07-17T02:21:00",
+    "lotw_upload_datetime": "2026-07-17T03:31:05",
+    "qsl_date": "2026-12-04T15:24:09",
+    "band": "20m",
+    "mode": "FT8",
+    "dxcc": "291",
+    "country": "UNITED STATES OF AMERICA",
+    "continent": "NA",
+    "confirmed": true,
+    "gridsquare": "DM26IF",
+    "state": "NV",
+    "cq_zone": "03",
+    "itu_zone": "06"
+  },
+  {
     "call": "KI4PT",
     "datetime": "2026-07-17T02:34:00",
     "lotw_upload_datetime": "2026-07-17T03:31:05",
@@ -31742,22 +31758,6 @@
     "state": "ON",
     "cq_zone": "04",
     "itu_zone": "04"
-  },
-  {
-    "call": "N4NJJ",
-    "datetime": "2026-07-17T02:21:00",
-    "lotw_upload_datetime": "2026-07-17T03:31:05",
-    "qsl_date": "2026-07-17T04:34:22",
-    "band": "20m",
-    "mode": "FT8",
-    "dxcc": "291",
-    "country": "UNITED STATES OF AMERICA",
-    "continent": "NA",
-    "confirmed": true,
-    "gridsquare": "DM26LA",
-    "state": "NV",
-    "cq_zone": "03",
-    "itu_zone": "06"
   },
   {
     "call": "KN4WJY",
