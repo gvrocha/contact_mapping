@@ -11403,5 +11403,41 @@
     "lat": 18.087484,
     "lon": -63.021044,
     "grid": "FK88LC"
+  },
+  "AB1EX": {
+    "lat": 34.755209,
+    "lon": -86.764287,
+    "grid": "EM64OS",
+    "state": "AL"
+  },
+  "K0MVH": {
+    "lat": 30.19942,
+    "lon": -97.808989,
+    "grid": "EM10CE",
+    "state": "TX"
+  },
+  "KI7URL": {
+    "lat": 43.84498,
+    "lon": -104.18269,
+    "grid": "DN73VU",
+    "state": "SD"
+  },
+  "KV4CA": {
+    "lat": 29.169175,
+    "lon": -82.091975,
+    "grid": "EL89WE",
+    "state": "FL"
+  },
+  "VA3VTE": {
+    "lat": 43.582567,
+    "lon": -79.759583,
+    "grid": "FN03CN",
+    "state": "ON"
+  },
+  "VA3ZYW": {
+    "lat": 51.0567,
+    "lon": -93.7501,
+    "grid": "EO31CB",
+    "state": "ON"
   }
 }
