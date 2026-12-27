@@ -544,22 +544,6 @@
     "itu_zone": "08"
   },
   {
-    "call": "5R8IC",
-    "datetime": "2026-12-14T02:31:00",
-    "lotw_upload_datetime": "2026-12-14T03:27:03",
-    "qsl_date": null,
-    "band": "40m",
-    "mode": "FT8",
-    "dxcc": "",
-    "country": "",
-    "continent": "AF",
-    "confirmed": false,
-    "gridsquare": "",
-    "state": "",
-    "cq_zone": "",
-    "itu_zone": ""
-  },
-  {
     "call": "HP1EUA",
     "datetime": "2026-12-14T02:25:00",
     "lotw_upload_datetime": "2026-12-14T03:27:03",
@@ -574,6 +558,22 @@
     "state": "",
     "cq_zone": "07",
     "itu_zone": "11"
+  },
+  {
+    "call": "5R8IC",
+    "datetime": "2026-12-14T02:31:00",
+    "lotw_upload_datetime": "2026-12-14T03:27:03",
+    "qsl_date": "2026-12-27T09:23:44",
+    "band": "40m",
+    "mode": "FT8",
+    "dxcc": "438",
+    "country": "MADAGASCAR",
+    "continent": "AF",
+    "confirmed": true,
+    "gridsquare": "LH43WA",
+    "state": "",
+    "cq_zone": "39",
+    "itu_zone": "53"
   },
   {
     "call": "KT0G",
