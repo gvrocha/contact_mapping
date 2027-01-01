@@ -8848,6 +8848,22 @@
     "itu_zone": "27"
   },
   {
+    "call": "UA3IHJ",
+    "datetime": "2026-10-03T14:11:00",
+    "lotw_upload_datetime": "2026-10-03T14:59:02",
+    "qsl_date": "2027-01-01T09:00:58",
+    "band": "17m",
+    "mode": "FT8",
+    "dxcc": "54",
+    "country": "EUROPEAN RUSSIA",
+    "continent": "EU",
+    "confirmed": true,
+    "gridsquare": "KO67ND",
+    "state": "TV",
+    "cq_zone": "16",
+    "itu_zone": "29"
+  },
+  {
     "call": "SP1MGM",
     "datetime": "2026-10-03T14:10:00",
     "lotw_upload_datetime": "2026-10-03T14:59:02",
@@ -8862,22 +8878,6 @@
     "state": "",
     "cq_zone": "15",
     "itu_zone": "28"
-  },
-  {
-    "call": "UA3IHJ",
-    "datetime": "2026-10-03T14:11:00",
-    "lotw_upload_datetime": "2026-10-03T14:59:02",
-    "qsl_date": null,
-    "band": "17m",
-    "mode": "FT8",
-    "dxcc": "",
-    "country": "",
-    "continent": "EU",
-    "confirmed": false,
-    "gridsquare": "",
-    "state": "",
-    "cq_zone": "",
-    "itu_zone": ""
   },
   {
     "call": "M0PBG",
@@ -18080,6 +18080,22 @@
     "itu_zone": "28"
   },
   {
+    "call": "SQ2OMK",
+    "datetime": "2026-09-06T19:37:00",
+    "lotw_upload_datetime": "2026-09-06T21:15:21",
+    "qsl_date": "2027-01-01T20:45:59",
+    "band": "17m",
+    "mode": "FT8",
+    "dxcc": "269",
+    "country": "POLAND",
+    "continent": "EU",
+    "confirmed": true,
+    "gridsquare": "JO93IA",
+    "state": "",
+    "cq_zone": "15",
+    "itu_zone": "28"
+  },
+  {
     "call": "LY2TS",
     "datetime": "2026-09-06T19:31:00",
     "lotw_upload_datetime": "2026-09-06T21:15:21",
@@ -18110,22 +18126,6 @@
     "state": "",
     "cq_zone": "15",
     "itu_zone": "28"
-  },
-  {
-    "call": "SQ2OMK",
-    "datetime": "2026-09-06T19:37:00",
-    "lotw_upload_datetime": "2026-09-06T21:15:21",
-    "qsl_date": null,
-    "band": "17m",
-    "mode": "FT8",
-    "dxcc": "",
-    "country": "",
-    "continent": "EU",
-    "confirmed": false,
-    "gridsquare": "",
-    "state": "",
-    "cq_zone": "",
-    "itu_zone": ""
   },
   {
     "call": "CB1SDC",
@@ -31699,17 +31699,17 @@
     "call": "KC1WAY",
     "datetime": "2026-07-21T10:08:00",
     "lotw_upload_datetime": "2026-07-21T10:19:03",
-    "qsl_date": null,
+    "qsl_date": "2027-01-01T14:46:20",
     "band": "20m",
     "mode": "FT8",
-    "dxcc": "",
-    "country": "",
+    "dxcc": "291",
+    "country": "UNITED STATES OF AMERICA",
     "continent": "NA",
-    "confirmed": false,
-    "gridsquare": "",
-    "state": "",
-    "cq_zone": "",
-    "itu_zone": ""
+    "confirmed": true,
+    "gridsquare": "FN42GH",
+    "state": "MA",
+    "cq_zone": "05",
+    "itu_zone": "08"
   },
   {
     "call": "N9AOT",
